@@ -28,7 +28,7 @@ class CustomerAccountManagementPlugin
         AccountManagementInterface $subject,
         CustomerInterface $customer,
         ?string $password = null,
-        string $redirectUrl = ''
+        ?string $redirectUrl = ''
     ): array {
         $result = [$customer, $password, $redirectUrl];
         $email = $customer->getEmail();
